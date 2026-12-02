@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Site admin · M. A. Salam</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+<header class="bar">
+  <div class="bar__l">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 18c3-3 6-3 9 0s6 3 9 0 4-2 4-2M5 23c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="16" cy="10" r="2.5" fill="currentColor"/></svg>
+    <div><b>Site admin</b><span id="status" class="status" aria-live="polite">Loading…</span></div>
+  </div>
+  <div class="bar__r">
+    <button class="btn btn--ghost" id="btnSettings" aria-haspopup="dialog">GitHub settings</button>
+    <a class="btn btn--ghost" id="btnPreview" href="index.html?preview=1" target="_blank" rel="noopener">Preview</a>
+    <button class="btn btn--ghost" id="btnDownload">Download JSON</button>
+    <button class="btn btn--solid" id="btnSave">Publish to GitHub</button>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="side" aria-label="Sections">
+    <ul id="sideNav"></ul>
+    <div class="side__foot">
+      <button class="link" id="btnReload">Reload from live site</button>
+      <button class="link" id="btnImport">Import a JSON file</button>
+      <input type="file" id="fileImport" accept="application/json,.json" hidden>
+    </div>
+  </nav>
+  <main class="main" id="main" tabindex="-1"></main>
+</div>
+
+<!-- Item editor -->
+<dialog id="editor" class="dlg" aria-labelledby="editorTitle">
+  <form method="dialog" id="editorForm" novalidate>
+    <header class="dlg__head"><h2 id="editorTitle">Edit</h2><button type="button" class="x" data-close aria-label="Close">×</button></header>
+    <div class="dlg__body" id="editorBody"></div>
+    <footer class="dlg__foot">
+      <button type="button" class="btn btn--ghost" data-close>Cancel</button>
+      <button type="submit" class="btn btn--solid" id="editorSave">Save item</button>
+    </footer>
+  </form>
+</dialog>
+
+<!-- Settings -->
+<dialog id="settings" class="dlg" aria-labelledby="setTitle">
+  <form method="dialog" id="settingsForm">
+    <header class="dlg__head"><h2 id="setTitle">GitHub settings</h2><button type="button" class="x" data-close aria-label="Close">×</button></header>
+    <div class="dlg__body">
+      <p class="help">Changes are saved by committing <code>data/site.json</code> to your repository. GitHub Pages then rebuilds the site, usually within a minute.</p>
+      <div class="grid2">
+        <label class="f"><span>Owner (user or organisation)</span><input name="owner" required placeholder="e.g. your-username" autocomplete="off"></label>
+        <label class="f"><span>Repository</span><input name="repo" required placeholder="e.g. your-username.github.io" autocomplete="off"></label>
+        <label class="f"><span>Branch</span><input name="branch" placeholder="main" autocomplete="off"></label>
+        <label class="f"><span>Personal access token</span><input name="token" type="password" placeholder="github_pat_…" autocomplete="off"></label>
+      </div>
+      <label class="check"><input type="checkbox" name="remember"> Remember the token on this device</label>
+      <p class="help">Create a fine-grained token at GitHub → Settings → Developer settings → Personal access tokens, limited to this one repository, with <b>Contents: Read and write</b> permission. Never share the token or put it in a file in the repository.</p>
+      <p class="help" id="setMsg" role="status"></p>
+    </div>
+    <footer class="dlg__foot">
+      <button type="button" class="btn btn--ghost" id="btnTest">Test connection</button>
+      <button type="submit" class="btn btn--solid">Save settings</button>
+    </footer>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/admin.js" defer></script>
+</body>
+</html>
