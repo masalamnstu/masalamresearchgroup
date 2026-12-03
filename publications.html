@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications | Prof. Dr. Mohammed Abdus Salam</title>
+<meta name="description" content="Full publication list of Prof. Dr. Mohammed Abdus Salam with search, filters, citation copy and BibTeX/CSV export.">
+<meta property="og:title" content="Publications | Prof. Dr. Mohammed Abdus Salam">
+<meta property="og:description" content="Full publication list of Prof. Dr. Mohammed Abdus Salam with search, filters, citation copy and BibTeX/CSV export.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B2E2C">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body data-page="publications">
+<main id="main">
+<header class="phero phero--page" data-hero="publications">
+  <div class="phero__inner"><div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> / Publications</p>
+    <p class="eyebrow">Google Scholar record</p>
+    <h1>Publications</h1>
+    <p class="lede">Journal articles, conference papers and book chapters, searchable and filterable. Export any selection as BibTeX or CSV.</p>
+  </div></div>
+</header>
+<section class="section">
+  <div class="wrap">
+    <dl class="pubstats" id="pubstats"></dl>
+    <div class="pubchart" id="pubchart" aria-label="Publications per year. Select a bar to filter by year."></div>
+    <div class="pubtools" role="search">
+      <label class="field"><span class="sr">Search publications</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="pubSearch" type="search" placeholder="Search title, journal, author or DOI"></label>
+      <label class="field field--select"><span class="sr">Year</span><select id="pubYear"></select></label>
+      <label class="field field--select"><span class="sr">Type</span><select id="pubType"></select></label>
+      <label class="field field--select"><span class="sr">Sort</span><select id="pubSort"><option value="year">Newest first</option><option value="cites">Most cited</option><option value="title">Title A–Z</option></select></label>
+    </div>
+    <div class="chips" id="pubTopics" role="group" aria-label="Filter by topic"></div>
+    <div class="pubbar">
+      <p class="pubcount" id="pubCount" aria-live="polite"></p>
+      <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+        <button class="btn btn--line btn--sm" id="expBib" type="button"><svg aria-hidden="true"><use href="#i-download"/></svg>BibTeX</button>
+        <button class="btn btn--line btn--sm" id="expCsv" type="button"><svg aria-hidden="true"><use href="#i-download"/></svg>CSV</button>
+      </div>
+    </div>
+    <ol class="publist" id="publist"></ol>
+    <div class="center" style="margin-top:2rem"><button class="btn btn--line" id="pubMore" hidden>Show more</button></div>
+  </div>
+</section>
+</main>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

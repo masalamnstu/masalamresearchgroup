@@ -16,12 +16,33 @@
       { k: "title", l: "Current title", ph: "Professor" }, { k: "department", l: "Department" }, { k: "faculty", l: "Faculty" },
       { k: "university", l: "University" }, { k: "labName", l: "Lab short name" }, { k: "labFullName", l: "Lab full name" },
       { k: "tagline", l: "Tagline", t: "textarea", rows: 2 }, { k: "photo", l: "Portrait photo", t: "image" },
+      { k: "quote", l: "Short quote (About page)", t: "textarea", rows: 2 },
       { k: "bio", l: "Biography", t: "paras", help: "Separate paragraphs with an empty line. The first paragraph is shown larger." },
       { k: "interests", l: "Research interests", t: "lines", help: "One per line." } ] },
     metrics: { label: "Metrics", kind: "list", title: "label", sub: (x) => `${x.value} · ${x.source || ""}`, help: "The number strip under the hero. Update from Google Scholar when citations change.", fields: [
       { k: "label", l: "Label", req: true }, { k: "value", l: "Value", req: true, ph: "1,477" }, { k: "source", l: "Source", ph: "Google Scholar" } ] },
-    research: { label: "Research themes", kind: "list", title: "title", sub: (x) => x.text, fields: [
-      { k: "title", l: "Title", req: true }, { k: "icon", l: "Icon", t: "select", opts: ICONS }, { k: "text", l: "Description", t: "textarea" } ] },
+    research: { label: "Research themes", kind: "list", title: "title", sub: (x) => x.text, help: "Each theme gets its own section on the Research page and a card on the Home page.", fields: [
+      { k: "title", l: "Title", req: true }, { k: "icon", l: "Icon", t: "select", opts: ICONS },
+      { k: "text", l: "Short summary (cards)", t: "textarea", rows: 3 }, { k: "details", l: "Full description (Research page)", t: "textarea", rows: 7 },
+      { k: "image", l: "Image", t: "image" }, { k: "imageCaption", l: "Image caption" },
+      { k: "methods", l: "Methods", t: "lines", help: "One per line." },
+      { k: "topics", l: "Publication topics linked to this theme", t: "lines", help: "One per line, exactly as written in the publication Topic field. Used to list the most cited papers." } ] },
+    studySites: { label: "Study sites (map)", kind: "list", title: "name", sub: (x) => `${x.country} · ${x.lat}, ${x.lon}`, help: "Pins on the Research page map. Find coordinates by right-clicking a place in Google Maps.", fields: [
+      { k: "name", l: "Place", req: true }, { k: "country", l: "Country" }, { k: "lat", l: "Latitude", t: "number", req: true, ph: "22.80" }, { k: "lon", l: "Longitude", t: "number", req: true, ph: "91.10" },
+      { k: "focus", l: "What was studied there", t: "textarea", rows: 2 } ] },
+    pages: { label: "Page banners", kind: "object", help: "The large photo at the top of each page. Upload your own photos or paste an image link. If you use someone else's photo, add it under Image credits.", fields: [
+      { k: "homeImage", l: "Home banner", t: "image" }, { k: "homeCaption", l: "Home caption" },
+      { k: "aboutImage", l: "About banner", t: "image" }, { k: "aboutCaption", l: "About caption" },
+      { k: "researchImage", l: "Research banner", t: "image" }, { k: "researchCaption", l: "Research caption" },
+      { k: "publicationsImage", l: "Publications banner", t: "image" }, { k: "publicationsCaption", l: "Publications caption" },
+      { k: "labImage", l: "Lab banner", t: "image" }, { k: "labCaption", l: "Lab caption" },
+      { k: "newsImage", l: "News banner", t: "image" }, { k: "newsCaption", l: "News caption" },
+      { k: "contactImage", l: "Contact banner (also used on the Home call-to-action)", t: "image" }, { k: "contactCaption", l: "Contact caption" } ] },
+    opportunities: { label: "Join the lab", kind: "list", title: "title", sub: (x) => x.text, fields: [
+      { k: "title", l: "Title", req: true }, { k: "text", l: "Text", t: "textarea", rows: 3 } ] },
+    credits: { label: "Image credits", kind: "list", title: "title", sub: (x) => `${x.author} · ${x.license}`, help: "Required for photos taken by other people (for example from Wikimedia Commons). Your own photos do not need an entry.", fields: [
+      { k: "title", l: "Description", req: true }, { k: "author", l: "Photographer / author" }, { k: "license", l: "Licence", ph: "CC BY-SA 4.0" },
+      { k: "source", l: "Source page URL" }, { k: "image", l: "Thumbnail", t: "image" } ] },
     publications: { label: "Publications", kind: "list", title: "title", sub: (x) => `${x.year || ""} · ${x.venue || ""}${x.selected ? " · ★ selected" : ""}`, search: true, sort: (a, b) => (b.year || 0) - (a.year || 0), doi: true,
       help: "Use “Add from DOI” to fill a new entry automatically. Mark the most important papers as Selected.", fields: [
       { k: "title", l: "Title", req: true, t: "textarea", rows: 2 }, { k: "authors", l: "Authors", help: "As they should appear, e.g. Salam, M.A., Paul, S.C." },
@@ -60,7 +81,7 @@
       { k: "siteTitle", l: "Browser title" }, { k: "description", l: "Search description", t: "textarea", rows: 3 },
       { k: "metricsNote", l: "Note under metrics" }, { k: "lastUpdated", l: "Last updated", help: "Set automatically when you publish." } ] }
   };
-  const ORDER = ["profile", "metrics", "research", "publications", "positions", "education", "awards", "supervision", "members", "alumni", "news", "conferences", "gallery", "service", "contact", "links", "meta"];
+  const ORDER = ["profile", "pages", "metrics", "research", "studySites", "publications", "positions", "education", "awards", "supervision", "members", "alumni", "opportunities", "news", "conferences", "gallery", "service", "contact", "links", "credits", "meta"];
 
   /* ---------- state ---------- */
   let data = null, current = "profile", dirty = false, query = "";
@@ -211,7 +232,7 @@
         input = `<div class="img"><img src="${esc(v || "assets/img/favicon.svg")}" alt="" data-prev>
           <div class="col"><input id="${id}" name="${f.k}" value="${esc(v)}" placeholder="assets/uploads/photo.jpg or https://…"${req}>
           <label class="btn btn--sm btn--ghost" style="align-self:flex-start">Upload image<input type="file" accept="image/jpeg,image/png,image/webp" data-up="${f.k}" hidden></label></div></div>`;
-      } else input = `<input id="${id}" name="${f.k}" type="${f.t === "number" ? "number" : f.t === "email" ? "email" : "text"}" value="${esc(v)}" placeholder="${esc(f.ph || "")}"${req}>`;
+      } else input = `<input id="${id}" name="${f.k}" type="${f.t === "number" ? "number" : f.t === "email" ? "email" : "text"}"${f.t === "number" ? ' step="any"' : ""} value="${esc(v)}" placeholder="${esc(f.ph || "")}"${req}>`;
       return `<div class="f"><span><label for="${id}">${esc(f.l)}${f.req ? " *" : ""}</label></span>${input}${help}<span class="err" data-err="${f.k}"></span></div>`;
     }).join("");
   }

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Prof. Dr. Mohammed Abdus Salam</title>
+<meta name="description" content="Contact Prof. Dr. Mohammed Abdus Salam, Department of Environmental Science and Disaster Management, NSTU.">
+<meta property="og:title" content="Contact | Prof. Dr. Mohammed Abdus Salam">
+<meta property="og:description" content="Contact Prof. Dr. Mohammed Abdus Salam, Department of Environmental Science and Disaster Management, NSTU.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B2E2C">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body data-page="contact">
+<main id="main">
+<header class="phero phero--page" data-hero="contact">
+  <div class="phero__inner"><div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> / Contact</p>
+    <p class="eyebrow">Get in touch</p>
+    <h1>Contact</h1>
+    <p class="lede">Questions about research, supervision or collaboration are welcome.</p>
+  </div></div>
+</header>
+<section class="section">
+  <div class="wrap contact">
+    <div class="ccard reveal">
+      <h2>Office</h2>
+      <div id="crows"></div>
+      <h3 class="h3 mt">Profiles</h3>
+      <ul class="profiles" id="profiles"></ul>
+    </div>
+    <div class="ccard reveal">
+      <h2>Send a message</h2>
+      <form class="form" id="msgForm" novalidate>
+        <div class="f"><label for="kind">Topic</label><select id="kind" name="kind"><option>Research collaboration</option><option>Thesis supervision</option><option>Research assistant enquiry</option><option>Other</option></select></div>
+        <div class="f"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required><span class="err" data-err="name"></span></div>
+        <div class="f"><label for="affil">Affiliation (optional)</label><input id="affil" name="affil" autocomplete="organization"></div>
+        <div class="f"><label for="subject">Subject</label><input id="subject" name="subject" required><span class="err" data-err="subject"></span></div>
+        <div class="f"><label for="message">Message</label><textarea id="message" name="message" required></textarea><span class="err" data-err="message"></span></div>
+        <button class="btn btn--solid" type="submit">Write email</button>
+        <p class="hint">This opens your own email app with the message filled in. Nothing is sent or stored by this website.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

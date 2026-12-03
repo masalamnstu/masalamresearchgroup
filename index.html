@@ -3,257 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prof. Dr. Mohammed Abdus Salam | Environmental Pollutants &amp; Risk Assessment</title>
-<meta name="description" content="Professor of Environmental Science and Disaster Management at Noakhali Science and Technology University. Research on heavy metals, microplastics, air quality and environmental health risk.">
-<meta property="og:title" content="Prof. Dr. Mohammed Abdus Salam">
-<meta property="og:description" content="Monitoring of Environmental Pollutants & Risk Assessment Lab, NSTU, Bangladesh.">
+<title>Home | Prof. Dr. Mohammed Abdus Salam</title>
+<meta name="description" content="Professor of Environmental Science and Disaster Management at NSTU. Research on heavy metals, microplastics, air quality and environmental health risk in coastal Bangladesh.">
+<meta property="og:title" content="Home | Prof. Dr. Mohammed Abdus Salam">
+<meta property="og:description" content="Professor of Environmental Science and Disaster Management at NSTU. Research on heavy metals, microplastics, air quality and environmental health risk in coastal Bangladesh.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0E3B38">
+<meta name="theme-color" content="#0B2E2C">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="top">
-  <div class="wrap nav__inner">
-    <a class="brand" href="#top" aria-label="Home">
-      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-mark"/></svg>
-      <span class="brand__text"><b data-bind="profile.shortName">M. A. Salam</b><small>Pollutants &amp; Risk Lab</small></span>
-    </a>
-    <nav aria-label="Primary">
-      <button class="nav__toggle" aria-expanded="false" aria-controls="navlist">
-        <span class="sr">Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h12"/></svg>
-      </button>
-      <ul id="navlist" class="nav__list">
-        <li><a href="#about">About</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#career">Career</a></li>
-        <li><a href="#lab">Lab</a></li>
-        <li><a href="#news">News</a></li>
-        <li><a href="#contact" class="nav__cta">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
+</head>
+<body data-page="home">
+<main id="main">
+<header class="phero" data-hero="home">
+  <div class="phero__inner"><div class="wrap">
+    <p class="eyebrow"><span data-bind="profile.title">Professor</span> · Environmental Science &amp; Disaster Management · NSTU</p>
+    <h1><span class="hon" data-bind="profile.honorific">Prof. Dr.</span><span data-bind="profile.name">Mohammed Abdus Salam</span></h1>
+    <p class="lede" data-bind="profile.tagline"></p>
+    <div class="phero__actions">
+      <a class="btn btn--sand" href="research.html">Explore the research</a>
+      <a class="btn btn--light" href="publications.html">Publications</a>
+    </div>
+    <dl class="mband" id="mband"></dl>
+  </div></div>
 </header>
 
-<main id="main">
-  <!-- HERO -->
-  <section class="hero">
-    <svg class="hero__contours" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <g fill="none" stroke="currentColor" stroke-width="1" id="contours"></g>
-    </svg>
-    <div class="wrap hero__grid">
-      <div class="hero__copy">
-        <p class="eyebrow reveal"><span data-bind="profile.title">Professor</span> · Environmental Science &amp; Disaster Management · NSTU</p>
-        <h1 class="hero__name reveal"><span class="hero__hon" data-bind="profile.honorific">Prof. Dr.</span> <span data-bind="profile.name">Mohammed Abdus Salam</span></h1>
-        <p class="hero__tag reveal" data-bind="profile.tagline"></p>
-        <div class="hero__actions reveal">
-          <a class="btn btn--solid" href="#publications">Browse publications</a>
-          <a class="btn btn--line" href="#contact">Get in touch</a>
-        </div>
-      </div>
-      <figure class="hero__portrait reveal">
-        <div class="portrait" id="portrait"></div>
-        <figcaption class="coord">
-          <span>22.79° N · 91.10° E</span>
-          <span data-bind="profile.labFullName">Monitoring of Environmental Pollutants &amp; Risk Assessment Lab</span>
-        </figcaption>
-      </figure>
+<section class="section">
+  <div class="wrap intro">
+    <div class="intro__portrait reveal"><div class="portrait" id="portrait"></div><div class="intro__badge" id="badge"></div></div>
+    <div class="reveal">
+      <p class="eyebrow eyebrow--ink">About</p>
+      <p class="lead" id="bioLead"></p>
+      <div class="prose" id="bioMore"></div>
+      <a class="linkarrow" href="about.html">Full profile and career<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
-    <div class="wrap">
-      <dl class="metrics reveal" id="metrics"></dl>
-      <p class="metrics__note" data-bind="meta.metricsNote"></p>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="wrap split">
-      <header class="sec-head">
-        <span class="sec-num">01</span>
-        <h2>About</h2>
-      </header>
-      <div>
-        <div class="prose" id="bio"></div>
-        <ul class="tags" id="interests" aria-label="Research interests"></ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- RESEARCH -->
-  <section class="section section--ink" id="research">
-    <div class="wrap">
-      <header class="sec-head sec-head--row">
-        <span class="sec-num">02</span>
-        <h2>Research</h2>
-        <p class="sec-lede">Five connected lines of work, from where a contaminant comes from to the dose a person ends up with.</p>
-      </header>
-      <ol class="themes" id="themes"></ol>
-    </div>
-  </section>
-
-  <!-- PUBLICATIONS -->
-  <section class="section" id="publications">
-    <div class="wrap">
-      <header class="sec-head sec-head--row">
-        <span class="sec-num">03</span>
-        <h2>Publications</h2>
-        <p class="sec-lede">Records from his <a href="#" data-link="Google Scholar">Google Scholar</a> profile, with DOI links where available. Filter by topic or year, or search.</p>
-      </header>
-
-      <div class="pubchart" id="pubchart" aria-label="Publications per year"></div>
-
-      <div class="pubtools" role="search">
-        <label class="field">
-          <span class="sr">Search publications</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
-          <input id="pubSearch" type="search" placeholder="Search title, journal, author">
-        </label>
-        <label class="field field--select">
-          <span class="sr">Year</span>
-          <select id="pubYear"><option value="">All years</option></select>
-        </label>
-        <label class="field field--select">
-          <span class="sr">Sort</span>
-          <select id="pubSort">
-            <option value="year">Newest first</option>
-            <option value="cites">Most cited</option>
-          </select>
-        </label>
-      </div>
-      <div class="chips" id="pubTopics" role="group" aria-label="Filter by topic"></div>
-      <p class="pubcount" id="pubCount" aria-live="polite"></p>
-      <ol class="publist" id="publist"></ol>
-      <div class="center"><button class="btn btn--line" id="pubMore" hidden>Show more</button></div>
-    </div>
-  </section>
-
-  <!-- CAREER -->
-  <section class="section section--paper2" id="career">
-    <div class="wrap">
-      <header class="sec-head sec-head--row">
-        <span class="sec-num">04</span>
-        <h2>Career</h2>
-        <p class="sec-lede">Teaching and research across Japan, Malaysia and Bangladesh.</p>
-      </header>
-      <div class="career">
-        <div>
-          <h3 class="h3">Positions</h3>
-          <ol class="timeline" id="positions"></ol>
-        </div>
-        <div>
-          <h3 class="h3">Education</h3>
-          <ol class="timeline timeline--edu" id="education"></ol>
-          <h3 class="h3 mt">Awards &amp; fellowships</h3>
-          <ul class="awards" id="awards"></ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- LAB -->
-  <section class="section" id="lab">
-    <div class="wrap">
-      <header class="sec-head sec-head--row">
-        <span class="sec-num">05</span>
-        <h2>Lab &amp; supervision</h2>
-        <p class="sec-lede" data-bind="profile.labFullName"></p>
-      </header>
-      <dl class="supervision" id="supervision"></dl>
-      <h3 class="h3">Current members</h3>
-      <ul class="people" id="members"></ul>
-      <div id="alumniWrap">
-        <h3 class="h3 mt">Alumni</h3>
-        <ul class="people people--compact" id="alumni"></ul>
-      </div>
-      <p class="join">Interested in joining the lab as a thesis student or research assistant? <a href="#contact">Write to Prof. Salam</a> with a short note on your interests.</p>
-    </div>
-  </section>
-
-  <!-- NEWS -->
-  <section class="section section--paper2" id="news">
-    <div class="wrap">
-      <header class="sec-head sec-head--row">
-        <span class="sec-num">06</span>
-        <h2>News &amp; activities</h2>
-      </header>
-      <ol class="news" id="newslist"></ol>
-      <div id="confWrap" hidden>
-        <h3 class="h3 mt">Conference presentations</h3>
-        <ol class="conflist" id="conflist"></ol>
-      </div>
-      <div id="galleryWrap" hidden>
-        <h3 class="h3 mt">Lab album</h3>
-        <div class="gallery" id="gallery"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SERVICE -->
-  <section class="section" id="service">
-    <div class="wrap split">
-      <header class="sec-head">
-        <span class="sec-num">07</span>
-        <h2>Service</h2>
-      </header>
-      <div>
-        <h3 class="h3" id="serviceTitle"></h3>
-        <p class="muted" id="serviceIntro"></p>
-        <ol class="service" id="serviceList"></ol>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="section section--ink" id="contact">
-    <div class="wrap contact">
-      <div>
-        <span class="sec-num">08</span>
-        <h2 class="contact__h">Work with<br><em>the lab.</em></h2>
-        <p class="sec-lede">Collaborations, student supervision and research enquiries are welcome.</p>
-        <a class="contact__mail" id="mailLink" href="#"></a>
-      </div>
-      <div class="contact__side">
-        <address id="address"></address>
-        <p id="phone"></p>
-        <a class="btn btn--light" id="mapLink" href="#" target="_blank" rel="noopener">Open in Maps</a>
-        <h3 class="h3 mt">Profiles</h3>
-        <ul class="profiles" id="profiles"></ul>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="foot">
-  <div class="wrap foot__inner">
-    <p>© <span id="year"></span> <span data-bind="profile.labName">Dr. M. A. Salam Lab</span>, NSTU.</p>
-    <p class="muted">Last updated <span data-bind="meta.lastUpdated"></span></p>
-    <a href="#top" class="totop">Back to top ↑</a>
   </div>
-</footer>
+</section>
 
-<!-- Icon sprite -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-mark" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 18c3-3 6-3 9 0s6 3 9 0 4-2 4-2M5 23c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="10" r="2.5" fill="currentColor"/></symbol>
-  <symbol id="i-metal" viewBox="0 0 48 48"><path d="M8 34 24 10l16 24Z"/><path d="M14 34v6h20v-6"/><circle cx="24" cy="26" r="3"/></symbol>
-  <symbol id="i-particle" viewBox="0 0 48 48"><path d="M10 30c4-8 10-4 14-10s10-8 14-2"/><rect x="12" y="10" width="6" height="4" rx="1"/><path d="m33 30 4 2-2 4-4-2Z"/><circle cx="20" cy="38" r="2"/><circle cx="38" cy="14" r="1.5"/></symbol>
-  <symbol id="i-air" viewBox="0 0 48 48"><path d="M6 18h24a5 5 0 1 0-5-5M6 26h32a5 5 0 1 1-5 5M6 34h14"/><circle cx="40" cy="20" r="1.5"/><circle cx="28" cy="38" r="1.5"/></symbol>
-  <symbol id="i-water" viewBox="0 0 48 48"><path d="M24 6c8 10 12 16 12 22a12 12 0 0 1-24 0c0-6 4-12 12-22Z"/><path d="M18 30a6 6 0 0 0 6 6"/></symbol>
-  <symbol id="i-leaf" viewBox="0 0 48 48"><path d="M10 38C10 18 22 10 40 8c0 18-8 30-28 30Z"/><path d="M10 38 30 18"/><path d="M6 42h36"/></symbol>
-  <symbol id="i-scholar" viewBox="0 0 24 24"><path d="M12 3 2 9l10 6 10-6Z"/><path d="M6 11.5V16c2 2 10 2 12 0v-4.5"/></symbol>
-  <symbol id="i-rg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 17V8h3a2.5 2.5 0 0 1 0 5H8m3 0 3 4"/></symbol>
-  <symbol id="i-orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 10v7M9 7v.01M12.5 10v7h2a3.5 3.5 0 0 0 0-7Z"/></symbol>
-  <symbol id="i-index" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
-  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8Z"/></symbol>
-  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
-</svg>
+<section class="section section--paper2">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">01</span><h2>Research at a glance</h2><p>Five connected lines of work, from where a contaminant comes from to the dose a person ends up with.</p><a class="btn btn--line more" href="research.html">All research</a></div>
+    <div class="tcards" id="tcards"></div>
+  </div>
+</section>
 
-<script src="assets/js/main.js" defer></script>
+<section class="section">
+  <div class="wrap split2">
+    <div>
+      <div class="sec-head"><span class="sec-num">02</span><h2>Recent papers</h2></div>
+      <ul class="minilist" id="recentPubs"></ul>
+      <p><a class="linkarrow" href="publications.html">Browse all publications<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+    </div>
+    <div>
+      <div class="sec-head"><span class="sec-num">03</span><h2>News</h2></div>
+      <ul class="minilist" id="recentNews"></ul>
+      <p><a class="linkarrow" href="news.html">All news<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="cta reveal"><img id="ctaImg" alt="">
+      <div><h2>Work with the lab</h2><p>Thesis supervision, research assistant roles and collaborations on coastal pollution, food safety and environmental health.</p></div>
+      <div class="phero__actions"><a class="btn btn--sand" href="lab.html">Join the lab</a><a class="btn btn--light" href="contact.html">Contact</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>

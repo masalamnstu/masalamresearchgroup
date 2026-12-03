@@ -33,7 +33,8 @@
       "Air quality",
       "Groundwater",
       "Coastal and mangrove ecosystems"
-    ]
+    ],
+    "quote": "Looking for effective collaboration for research, publication and joint research grants."
   },
   "metrics": [
     {
@@ -67,31 +68,93 @@
       "id": "r1",
       "title": "Heavy metals and food-chain risk",
       "icon": "metal",
-      "text": "Trace and toxic metals in soil, sediment, vegetables, fish and seafood, with source apportionment (PMF, multivariate statistics) and probabilistic health risk assessment for consumers."
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tenualosa_ilisha_%28%E0%A6%87%E0%A6%B2%E0%A6%BF%E0%A6%B6%29%2C_taken_from_Chandpur_Fish_Market_%283%29.jpg?width=1600",
+      "imageCaption": "Hilsa at Chandpur fish market",
+      "text": "Trace and toxic metals in soil, sediment, vegetables, fish and seafood, and the health risk they carry for the people who eat them.",
+      "details": "Much of the group's work follows metals from where they enter the environment to where they reach the plate. Studies have covered roadside farmland along the Dhaka-Mymensingh highway, soil near a lead-acid battery industry, an unplanned urban dumpsite, coastal and estuarine sediments in southern Bangladesh and Malaysia, and commonly eaten fish and seafood. Each study pairs measured concentrations with pollution indices, source apportionment and dietary health risk estimates.",
+      "methods": [
+        "Pollution and ecological risk indices",
+        "Positive matrix factorisation (PMF) for source apportionment",
+        "Multivariate statistics and geostatistics",
+        "Deterministic and Monte Carlo health risk assessment"
+      ],
+      "topics": [
+        "Heavy metals & health risk"
+      ]
     },
     {
       "id": "r2",
       "title": "Microplastics in coastal systems",
       "icon": "particle",
-      "text": "Occurrence, polymer composition and sources of microplastics in fish, shellfish, salt and estuarine environments of the Bay of Bengal coast, and the dietary exposure that follows."
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Flocculation_of_Microplastics_with_Fenugreek_Polymer.jpg?width=1600",
+      "imageCaption": "Microplastic samples in water",
+      "text": "Occurrence, polymer types and sources of microplastics in fish, shellfish, salt and estuarine environments of the Bay of Bengal coast.",
+      "details": "A growing line of work in the lab looks at microplastics in commercially important fish and other foods from the Bay of Bengal coast. The questions are practical ones: how many particles are present, what they are made of, where they likely came from, and how much a typical consumer might take in through diet.",
+      "methods": [
+        "Particle extraction and counting",
+        "Polymer identification",
+        "Statistical and model-based source apportionment",
+        "Dietary exposure estimation"
+      ],
+      "topics": [
+        "Microplastics"
+      ]
     },
     {
       "id": "r3",
       "title": "Air quality and bioaerosols",
       "icon": "air",
-      "text": "Particulate matter, black carbon and microbial bioaerosols, their links with meteorology, and machine-learning forecasting of PM2.5 for Bangladeshi cities."
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_Pollution_in_Dhaka.jpg?width=1600",
+      "imageCaption": "Brick kiln chimneys and haze near Dhaka",
+      "text": "Particulate matter, black carbon and microbial bioaerosols, their links with weather, and machine-learning forecasts of PM2.5.",
+      "details": "Air pollution work ranges from roadside particulate matter in Penang to PM2.5 forecasting for Bangladeshi cities, particles around gas-fired power plants, street dust in Dhaka, black carbon and PAH emissions, and a meta-analysis of respiratory risks from microbial bioaerosols. His PhD research in Japan measured particle-bound polycyclic aromatic hydrocarbons and perfluorinated compounds in Yokohama.",
+      "methods": [
+        "Ambient particulate matter monitoring",
+        "Meteorology-pollutant relationships",
+        "Machine learning forecasting (ARIMA-ANN, ARIMA-SVM, CatBoost)",
+        "Systematic review and meta-analysis"
+      ],
+      "topics": [
+        "Air quality"
+      ]
     },
     {
       "id": "r4",
       "title": "Groundwater and water quality",
       "icon": "water",
-      "text": "Groundwater potential and vulnerability mapping with GIS, AHP and machine learning, and drinking-water quality in coastal districts."
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tube_well_installation_project_for_safe_drinking_water_supply_by_Needy_Foundation_06.jpg?width=1600",
+      "imageCaption": "A hand tube well, the main drinking-water source in rural Bangladesh",
+      "text": "Groundwater potential and vulnerability mapping with GIS, AHP and machine learning, and drinking-water quality in coastal districts.",
+      "details": "Most people in rural Bangladesh drink groundwater from hand tube wells, so its quantity and quality matter directly for health. The group maps groundwater potential and vulnerability using remote sensing, GIS and multi-criteria methods, and assesses surface and groundwater quality in urban rivers and coastal districts such as Bhola.",
+      "methods": [
+        "GIS and remote sensing",
+        "Analytic hierarchy process (AHP) with machine learning",
+        "DRASTIC vulnerability index",
+        "Water quality and health risk indices"
+      ],
+      "topics": [
+        "Water & groundwater"
+      ]
     },
     {
       "id": "r5",
       "title": "Coastal ecology and climate",
       "icon": "leaf",
-      "text": "Mangrove carbon, Sundarbans biodiversity and river dynamics, extreme climate indices and community-based adaptation in coastal Bangladesh."
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nijhum_Dwip_%2803%29.jpg?width=1600",
+      "imageCaption": "Mangrove shoreline, Nijhum Dwip, Noakhali",
+      "text": "Mangrove carbon, Sundarbans biodiversity and river dynamics, climate extremes and community-based adaptation on the coast.",
+      "details": "Rooted in his forestry training, this strand covers mangrove carbon accumulation in planted Sonneratia apetala stands, biodiversity loss and river erosion in the Sundarbans, extreme climate indices and drought, salinity intrusion, and how coastal communities adapt their farming and water use.",
+      "methods": [
+        "Field carbon stock assessment",
+        "Geospatial change analysis",
+        "Climate trend and extreme index analysis",
+        "Household and community surveys"
+      ],
+      "topics": [
+        "Forest & coastal ecology",
+        "Climate & land",
+        "Soil & agriculture"
+      ]
     }
   ],
   "publications": [
@@ -1770,6 +1833,30 @@
   ],
   "news": [
     {
+      "id": "n7",
+      "date": "Jun 2026",
+      "title": "Appointed Acting Director, Institute of Information Sciences",
+      "text": "Prof. Salam served as Acting Director of the Institute of Information Sciences (IIS) at NSTU from June to July 2026.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Noakhali_Science_and_Technology_University_06.jpg?width=1600",
+      "link": ""
+    },
+    {
+      "id": "n6",
+      "date": "Dec 2025",
+      "title": "Promoted to Professor",
+      "text": "Dr. Salam was promoted to Professor in the Department of Environmental Science and Disaster Management, NSTU, on 23 December 2025.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Administrative_Building_of_Noakhali_Science_and_Technology_University.jpg?width=1600",
+      "link": ""
+    },
+    {
+      "id": "n8",
+      "date": "2024",
+      "title": "NSTU Research Award 2024",
+      "text": "Recognised in the NSTU Research Awards, following earlier awards in 2021 and 2023.",
+      "image": "",
+      "link": ""
+    },
+    {
       "id": "n1",
       "date": "2020",
       "title": "Collaborative discussion between Dr. M. A. Salam Lab and delegates from the Netherlands",
@@ -1864,6 +1951,291 @@
       "label": "Facebook",
       "url": "https://www.facebook.com/mohammed.a.salam.77/",
       "icon": "facebook"
+    }
+  ],
+  "credits": [
+    {
+      "id": "cmangrove",
+      "title": "Mangrove creek in the Sundarbans",
+      "author": "Pinakpani",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sundarban_Mangrove_forest_07.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sundarban_Mangrove_forest_07.jpg?width=400"
+    },
+    {
+      "id": "cmangrove2",
+      "title": "Tidal channel in the Sundarbans",
+      "author": "Pinakpani",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sundarban_Mangrove_forest_14.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sundarban_Mangrove_forest_14.jpg?width=400"
+    },
+    {
+      "id": "cnstu",
+      "title": "Administrative Building, Noakhali Science and Technology University",
+      "author": "Aalim41",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Administrative_Building_of_Noakhali_Science_and_Technology_University.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Administrative_Building_of_Noakhali_Science_and_Technology_University.jpg?width=400"
+    },
+    {
+      "id": "cnstu2",
+      "title": "NSTU campus",
+      "author": "Rafidul1612",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Noakhali_Science_and_Technology_University_06.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Noakhali_Science_and_Technology_University_06.jpg?width=400"
+    },
+    {
+      "id": "cboats",
+      "title": "Fishing boats along the Bangladesh coast",
+      "author": "Amdadphoto",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fishing_Boats_along_the_Coast.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fishing_Boats_along_the_Coast.jpg?width=400"
+    },
+    {
+      "id": "chatiya",
+      "title": "Boat traffic off Hatiya Island, Noakhali",
+      "author": "Aftab Hossain",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hatiya_Island_3.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hatiya_Island_3.jpg?width=400"
+    },
+    {
+      "id": "csmog",
+      "title": "Brick kiln chimneys and haze near Dhaka",
+      "author": "Mirza Khalid",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Air_Pollution_in_Dhaka.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_Pollution_in_Dhaka.jpg?width=400"
+    },
+    {
+      "id": "cfactory",
+      "title": "Industrial emissions on the Buriganga near Dhaka",
+      "author": "Kritzolina",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pollution_by_a_factory_on_the_bank_of_the_Buriganga_near_Dhaka_02.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pollution_by_a_factory_on_the_bank_of_the_Buriganga_near_Dhaka_02.jpg?width=400"
+    },
+    {
+      "id": "ctubewell",
+      "title": "A hand tube well, the main drinking-water source in rural Bangladesh",
+      "author": "Needy Foundation (NF)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tube_well_installation_project_for_safe_drinking_water_supply_by_Needy_Foundation_06.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tube_well_installation_project_for_safe_drinking_water_supply_by_Needy_Foundation_06.jpg?width=400"
+    },
+    {
+      "id": "cmicroplastic",
+      "title": "Microplastic samples in water",
+      "author": "JosephTarletonTX",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Flocculation_of_Microplastics_with_Fenugreek_Polymer.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Flocculation_of_Microplastics_with_Fenugreek_Polymer.jpg?width=400"
+    },
+    {
+      "id": "clab",
+      "title": "Analytical instruments in an environmental chemistry laboratory",
+      "author": "Sarka Na kopci",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Liquid_chromatograph_with_a_mass_spectrometer_operating_on_the_principle_of_flight_time_in_combination_with_a_quadrupole_analyzer_%28qTOF%29_in_CAFIA_laboratory%2C_Czech_Republic.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liquid_chromatograph_with_a_mass_spectrometer_operating_on_the_principle_of_flight_time_in_combination_with_a_quadrupole_analyzer_%28qTOF%29_in_CAFIA_laboratory%2C_Czech_Republic.jpg?width=400"
+    },
+    {
+      "id": "chilsa",
+      "title": "Hilsa at Chandpur fish market",
+      "author": "Nahid Sultan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tenualosa_ilisha_%28%E0%A6%87%E0%A6%B2%E0%A6%BF%E0%A6%B6%29%2C_taken_from_Chandpur_Fish_Market_%283%29.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tenualosa_ilisha_%28%E0%A6%87%E0%A6%B2%E0%A6%BF%E0%A6%B6%29%2C_taken_from_Chandpur_Fish_Market_%283%29.jpg?width=400"
+    },
+    {
+      "id": "chilsa2",
+      "title": "Fish landing at Chandpur",
+      "author": "Nahid Sultan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tenualosa_ilisha_%28%E0%A6%87%E0%A6%B2%E0%A6%BF%E0%A6%B6%29%2C_taken_from_Chandpur_Fish_Market_%281%29.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tenualosa_ilisha_%28%E0%A6%87%E0%A6%B2%E0%A6%BF%E0%A6%B6%29%2C_taken_from_Chandpur_Fish_Market_%281%29.jpg?width=400"
+    },
+    {
+      "id": "cnijhum",
+      "title": "Mangrove shoreline, Nijhum Dwip, Noakhali",
+      "author": "Md Saiful Islam Khan (Aopu)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nijhum_Dwip_%2803%29.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nijhum_Dwip_%2803%29.jpg?width=400"
+    },
+    {
+      "id": "cnijhum2",
+      "title": "Open water off Nijhum Dwip",
+      "author": "Md Saiful Islam Khan (Aopu)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nijhum_Dwip_%2805%29.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nijhum_Dwip_%2805%29.jpg?width=400"
+    },
+    {
+      "id": "cnijhum3",
+      "title": "Coastal plantation, Nijhum Dwip",
+      "author": "Md Saiful Islam Khan (Aopu)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nijhum_Dwip_%2804%29.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nijhum_Dwip_%2804%29.jpg?width=400"
+    },
+    {
+      "id": "csalt",
+      "title": "Salt pans at Teknaf",
+      "author": "Mahbub Hossain Shaheed (mahosha)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Salt_Field-Teknaf.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Salt_Field-Teknaf.jpg?width=400"
+    },
+    {
+      "id": "cmodis",
+      "title": "Meghna sediment plume entering the Bay of Bengal, seen by MODIS",
+      "author": "MODIS Land Rapid Response Team, NASA GSFC",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Meghna_River_sediment_in_the_Bay_of_Bengal_%28MODIS_2019-11-24%29.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Meghna_River_sediment_in_the_Bay_of_Bengal_%28MODIS_2019-11-24%29.jpg?width=400"
+    }
+  ],
+  "pages": {
+    "homeImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sundarban_Mangrove_forest_07.jpg?width=1600",
+    "homeCaption": "Mangrove creek in the Sundarbans",
+    "aboutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Administrative_Building_of_Noakhali_Science_and_Technology_University.jpg?width=1600",
+    "aboutCaption": "Administrative Building, Noakhali Science and Technology University",
+    "researchImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Meghna_River_sediment_in_the_Bay_of_Bengal_%28MODIS_2019-11-24%29.jpg?width=1600",
+    "researchCaption": "Meghna sediment plume entering the Bay of Bengal, seen by MODIS",
+    "publicationsImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Liquid_chromatograph_with_a_mass_spectrometer_operating_on_the_principle_of_flight_time_in_combination_with_a_quadrupole_analyzer_%28qTOF%29_in_CAFIA_laboratory%2C_Czech_Republic.jpg?width=1600",
+    "publicationsCaption": "Analytical instruments in an environmental chemistry laboratory",
+    "labImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Noakhali_Science_and_Technology_University_06.jpg?width=1600",
+    "labCaption": "NSTU campus",
+    "newsImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Fishing_Boats_along_the_Coast.jpg?width=1600",
+    "newsCaption": "Fishing boats along the Bangladesh coast",
+    "contactImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Nijhum_Dwip_%2803%29.jpg?width=1600",
+    "contactCaption": "Mangrove shoreline, Nijhum Dwip, Noakhali"
+  },
+  "studySites": [
+    {
+      "id": "s1",
+      "name": "Noakhali coast",
+      "country": "Bangladesh",
+      "lat": 22.8,
+      "lon": 91.1,
+      "focus": "Coastal sediments, potentially toxic elements, home base of the lab at NSTU"
+    },
+    {
+      "id": "s2",
+      "name": "Sundarbans mangroves",
+      "country": "Bangladesh",
+      "lat": 22.0,
+      "lon": 89.4,
+      "focus": "Heavy metals in mud soils, biodiversity loss, river erosion and accretion"
+    },
+    {
+      "id": "s3",
+      "name": "Dhaka",
+      "country": "Bangladesh",
+      "lat": 23.81,
+      "lon": 90.41,
+      "focus": "Street dust, urban river water quality, air pollution"
+    },
+    {
+      "id": "s4",
+      "name": "Dhaka-Mymensingh highway",
+      "country": "Bangladesh",
+      "lat": 24.25,
+      "lon": 90.4,
+      "focus": "Roadside soil and vegetables, heavy metals"
+    },
+    {
+      "id": "s5",
+      "name": "Bhola",
+      "country": "Bangladesh",
+      "lat": 22.69,
+      "lon": 90.65,
+      "focus": "Coastal groundwater quality"
+    },
+    {
+      "id": "s6",
+      "name": "Nijhum Dwip, Hatiya",
+      "country": "Bangladesh",
+      "lat": 22.05,
+      "lon": 91.0,
+      "focus": "Cyclone impacts and adaptation on an offshore island"
+    },
+    {
+      "id": "s7",
+      "name": "Chattogram",
+      "country": "Bangladesh",
+      "lat": 22.36,
+      "lon": 91.78,
+      "focus": "Solid waste, tree diversity in Dudhpukuria-Dhopachori Wildlife Sanctuary"
+    },
+    {
+      "id": "s8",
+      "name": "Jamuna char lands, Sirajganj",
+      "country": "Bangladesh",
+      "lat": 24.45,
+      "lon": 89.7,
+      "focus": "Flood impacts and coping"
+    },
+    {
+      "id": "s9",
+      "name": "Perak River",
+      "country": "Malaysia",
+      "lat": 4.3,
+      "lon": 100.9,
+      "focus": "Sediment metals, water quality, fish contamination"
+    },
+    {
+      "id": "s10",
+      "name": "Kelantan coast",
+      "country": "Malaysia",
+      "lat": 6.2,
+      "lon": 102.25,
+      "focus": "Estuarine sediment metals, mangroves, river health"
+    },
+    {
+      "id": "s11",
+      "name": "Kedah and Selangor coasts",
+      "country": "Malaysia",
+      "lat": 5.0,
+      "lon": 100.8,
+      "focus": "Heavy metals in marine fish and seafood"
+    },
+    {
+      "id": "s12",
+      "name": "Penang",
+      "country": "Malaysia",
+      "lat": 5.35,
+      "lon": 100.33,
+      "focus": "Roadside PM2.5 and PM10"
+    },
+    {
+      "id": "s13",
+      "name": "Yokohama",
+      "country": "Japan",
+      "lat": 35.44,
+      "lon": 139.64,
+      "focus": "Particle-bound PAHs and perfluorinated compounds (PhD research)"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "title": "MSc thesis students",
+      "text": "ESDM students at NSTU interested in pollution monitoring, exposure and risk assessment can discuss thesis topics with Prof. Salam."
+    },
+    {
+      "id": "o2",
+      "title": "Research assistants",
+      "text": "Motivated graduates with field, laboratory or data-analysis skills are welcome to ask about research assistant roles on ongoing projects."
+    },
+    {
+      "id": "o3",
+      "title": "Collaborations",
+      "text": "The lab welcomes joint work with national and international researchers on coastal pollution, food safety and environmental health."
     }
   ]
 }

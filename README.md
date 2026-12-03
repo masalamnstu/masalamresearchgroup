@@ -1,16 +1,29 @@
 # Prof. Dr. Mohammed Abdus Salam: academic website
 
-A static website for GitHub Pages. All content lives in one file, `data/site.json`. The page at `/admin.html` lets you add, edit, reorder and delete content in the browser and publish it straight to GitHub, with no server and no cost.
+A multi-page static website for GitHub Pages. All content lives in one file, `data/site.json`, and every page is built from it in the browser. The page at `/admin.html` lets you add, edit, reorder and delete content and publish it straight to GitHub, with no server and no cost.
 
 ```
-index.html            public site
-admin.html            content editor (not linked from the site, marked noindex)
-data/site.json        all content
-assets/css, assets/js styles and scripts
-assets/img            favicon
-assets/uploads        images uploaded from the admin panel
-.nojekyll             tells GitHub Pages to serve files as they are
+index.html          Home: banner, metrics, research cards, recent papers and news
+about.html          Biography, career timeline, education, awards, IFB service
+research.html       Five research themes with photos, methods and most-cited papers,
+                    an interactive map of study sites, and a field photo strip
+publications.html   All publications: search, topic/year/type filters, year chart,
+                    copy citation, BibTeX and CSV export, shareable filter links
+lab.html            Supervision record, members, alumni, join-the-lab
+news.html           News cards, conference presentations, lab album with lightbox
+contact.html        Office details, profile links, message form (opens the email app)
+credits.html        Licences for third-party photos
+admin.html          Content editor (not linked from the site, marked noindex)
+data/site.json      All content
+assets/             Styles, scripts, favicon, uploaded images
+.nojekyll           Tells GitHub Pages to serve files as they are
 ```
+
+### Photos
+
+Page banners and research photos are openly licensed images from Wikimedia Commons, loaded directly from Wikimedia. Each one is credited on `credits.html`, as the licences require. Replace any of them with your own photos in the admin panel under **Page banners** and **Research themes** (use **Upload image**). If you remove a Commons photo, also remove its entry under **Image credits**. The map uses OpenStreetMap/CARTO tiles and the Leaflet library.
+
+No photos of Prof. Salam or lab members are included. Upload them yourself (Profile → Portrait photo, Lab members → Photo, Lab album, News → Image) with their permission.
 
 ## 1. Put the site on GitHub Pages
 
@@ -58,6 +71,8 @@ The content comes from his Google Scholar, Facebook and ResearchGate profiles, t
 - **Lab members**: only one current member and one alumnus are listed. Add the others.
 - **Phone number** is the one on the NSTU department page. Remove it under **Contact** if he prefers email only.
 - **Portrait**: upload a photo under **Profile → Portrait photo**. Until then a monogram is shown.
+- **Study sites** on the map are placed at approximate town or region level from paper titles. Adjust them under **Study sites (map)**.
+- **Research theme texts** summarise his published work. Ask Prof. Salam to read them once.
 
 ## Custom domain (optional)
 
