@@ -4,7 +4,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const safeUrl = (u) => (/^(https?:|mailto:|tel:|assets\/|\.\/|#|[a-z0-9-]+\.html)/i.test(String(u || "").trim()) ? String(u).trim() : "");
+  const safeUrl = (u) => { const v = String(u || "").trim(); return /^(https?:|mailto:|tel:|assets\/|\.\/|#|[\w-]+\.html)/i.test(v) || /^[\w.\/-]+\.(jpe?g|png|webp|gif|svg|avif)$/i.test(v) ? v : ""; };
   const get = (o, p) => p.split(".").reduce((a, k) => (a == null ? a : a[k]), o);
   const initials = (n) => String(n || "").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
   const PAGE = document.body.dataset.page;
@@ -58,7 +58,7 @@
     document.body.insertAdjacentHTML("afterbegin", SPRITE + `<a class="skip" href="#main">Skip to content</a>
     <header class="nav" id="top"><div class="wrap nav__inner">
       <a class="brand" href="index.html"><svg class="brand__mark" aria-hidden="true"><use href="#i-mark"/></svg>
-        <span class="brand__text"><b>${esc(p.shortName || p.name)}</b><small>${esc(p.labName ? "Pollutants & Risk Lab" : "")}</small></span></a>
+        <span class="brand__text"><b>${esc(p.labName || p.name)}</b><small>NSTU · Bangladesh</small></span></a>
       <nav aria-label="Primary"><button class="nav__toggle" aria-expanded="false" aria-controls="navlist"><span class="sr">Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h12"/></svg></button>
         <ul id="navlist" class="nav__list">${NAV.map(([h, l, k]) => `<li><a href="${h}"${k === PAGE ? ' aria-current="page"' : ""}>${l}</a></li>`).join("")}
         <li><a class="nav__cta" href="contact.html"${PAGE === "contact" ? ' aria-current="page"' : ""}>Contact</a></li></ul></nav>
@@ -66,12 +66,12 @@
     const c = d.contact || {};
     document.body.insertAdjacentHTML("beforeend", `<footer class="foot"><div class="wrap">
       <div class="foot__top">
-        <div class="foot__brand"><b>${esc(p.honorific)} ${esc(p.name)}</b><p>${esc(p.labFullName || "")}<br>${esc(p.department || "")}<br>${esc(p.university || "")}</p></div>
+        <div class="foot__brand"><b>${esc(p.labName || p.name)}</b><p>Led by ${esc(p.honorific)} ${esc(p.name)}<br>${esc(p.department || "")}<br>${esc(p.university || "")}</p></div>
         <div><h4>Explore</h4><ul>${NAV.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}<li><a href="contact.html">Contact</a></li></ul></div>
         <div><h4>Contact</h4><ul>${c.email ? `<li><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></li>` : ""}${(c.address || []).slice(-1).map((a) => `<li>${esc(a)}</li>`).join("")}
           ${(d.links || []).filter((l) => safeUrl(l.url)).slice(0, 4).map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`).join("")}</ul></div>
       </div>
-      <div class="foot__bottom"><span>© ${new Date().getFullYear()} ${esc(p.labName || "")}, NSTU. Updated ${esc(d.meta?.lastUpdated || "")}.</span><span><a href="credits.html">Image credits</a> · <a href="#top">Back to top ↑</a></span></div>
+      <div class="foot__bottom"><span>© ${new Date().getFullYear()} ${esc(p.labName || "")}, Noakhali Science and Technology University</span><span><a href="credits.html">Image credits</a> · <a href="#top">Back to top ↑</a></span></div>
     </div></footer><div class="toast" id="toast" role="status" aria-live="polite"></div>`);
 
     const nav = $(".nav"), list = $("#navlist"), tog = $(".nav__toggle");
@@ -81,7 +81,7 @@
     const onScroll = () => nav.classList.toggle("is-solid", !hasHero || scrollY > 60 || list.classList.contains("open"));
     addEventListener("scroll", onScroll, { passive: true }); onScroll();
     addEventListener("keydown", (e) => { if (e.key === "Escape" && list.classList.contains("open")) { list.classList.remove("open"); tog.setAttribute("aria-expanded", "false"); tog.focus(); onScroll(); } });
-    if (d.meta?.siteTitle) document.title = (document.title.split("|")[0].trim() || "") + " | " + (p.honorific ? p.honorific + " " : "") + p.name;
+    if (d.meta?.siteTitle) document.title = (document.title.split("|")[0].trim() || "") + " | " + d.meta.siteTitle;
   }
 
   function hero(d) {
@@ -92,7 +92,7 @@
       const img = new Image(); img.className = "phero__img"; img.alt = ""; img.decoding = "async";
       img.onload = () => img.classList.add("loaded"); img.src = src;
       h.prepend(img);
-      if (cap) h.insertAdjacentHTML("beforeend", `<p class="phero__cap">${esc(cap)} · <a href="credits.html">credit</a></p>`);
+      if (cap) h.insertAdjacentHTML("beforeend", `<p class="phero__cap">${esc(cap)}${/^https?:/i.test(src) ? ' · <a href="credits.html">credit</a>' : ""}</p>`);
     }
   }
   function binds(d) {
@@ -122,6 +122,7 @@
     els.forEach((e) => io.observe(e));
   }
   function lightbox(root) {
+    if (!root) return;
     root.addEventListener("click", (e) => {
       const img = e.target.closest("img[data-full]"); if (!img) return;
       const lb = document.createElement("div"); lb.className = "lb"; lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true"); lb.setAttribute("aria-label", "Image viewer");
@@ -181,7 +182,7 @@
     $("#bioLead").textContent = (p.bio || [])[0] || "";
     $("#bioMore").innerHTML = (p.bio || []).slice(1, 3).map((t) => `<p>${esc(t)}</p>`).join("");
     const since = (d.positions || []).find((x) => /Professor$/.test(x.role) && /present/i.test(x.end || ""));
-    $("#badge").innerHTML = `<b>${(d.publications || []).length}</b><span>publications on record${since ? `, Professor since ${esc(since.start)}` : ""}</span>`;
+    $("#badge").innerHTML = `<b>${(d.publications || []).length}</b><span>publications${since ? ` · Professor since ${esc(since.start)}` : ""}</span>`;
     $("#tcards").innerHTML = (d.research || []).map((t, i) => `<a class="tcard reveal" href="research.html#${esc(t.id)}">
       ${safeUrl(t.image) ? `<img src="${esc(t.image)}" alt="" loading="lazy">` : ""}
       <div class="tcard__body"><span class="tcard__n">${String(i + 1).padStart(2, "0")}</span><h3>${esc(t.title)}</h3><p>${esc(t.text)}</p></div></a>`).join("");
@@ -195,7 +196,7 @@
     const p = d.profile || {};
     portrait(p, $("#portrait"));
     $("#bio").innerHTML = (p.bio || []).map((t, i) => i === 0 ? `<p class="lead">${esc(t)}</p>` : `<p>${esc(t)}</p>`).join("");
-    if (p.quote) $("#quote").innerHTML = `“${esc(p.quote)}”<cite>From his ResearchGate profile</cite>`; else $("#quote").remove();
+    if (p.quote) $("#quote").innerHTML = `“${esc(p.quote)}”<cite>${esc(p.honorific)} ${esc(p.name)}</cite>`; else $("#quote").remove();
     $("#interests").innerHTML = (p.interests || []).map((t) => `<li>${esc(t)}</li>`).join("");
     const cur = (d.positions || []).find((x) => /present/i.test(x.end || "")) || {};
     const phd = (d.education || [])[0] || {};
@@ -206,9 +207,6 @@
       <p class="tl__role">${esc(x.role)}</p><p class="tl__org">${esc(x.org)}</p>${x.place ? `<p class="tl__place">${esc(x.place)}</p>` : ""}</li>`).join("");
     $("#education").innerHTML = (d.education || []).map((x) => `<li>${x.year ? `<span class="tl__when">${esc(x.year)}</span>` : ""}<p class="tl__role">${esc(x.degree)}</p><p class="tl__org">${esc(x.org)}${x.place ? ", " + esc(x.place) : ""}</p></li>`).join("");
     $("#awards").innerHTML = (d.awards || []).map((x) => `<li><span class="yr">${esc(x.year)}</span><div><b>${esc(x.title)}</b><small>${esc(x.org)}</small></div></li>`).join("");
-    const s = d.service;
-    if (s && (s.items || []).length) { $("#serviceTitle").textContent = s.title || ""; $("#serviceIntro").textContent = s.intro || ""; $("#serviceList").innerHTML = s.items.map((i) => `<li>${esc(i)}</li>`).join(""); }
-    else $("#service").remove();
   };
 
   R.research = (d) => {
@@ -256,7 +254,7 @@
     const st = { q: qs.get("q") || "", year: qs.get("year") || "", topic: qs.get("topic") || "", type: qs.get("type") || "", sort: qs.get("sort") || "year", shown: PAGE_N };
     const cites = PUBS.reduce((a, p) => a + (p.citations || 0), 0);
     const years = [...new Set(PUBS.map((p) => p.year).filter(Boolean))].sort((a, b) => b - a);
-    $("#pubstats").innerHTML = [["Records", PUBS.length], ["Citations (listed papers)", cites.toLocaleString("en-US")], ["With DOI", PUBS.filter((p) => p.doi).length], ["Years active", years.length ? `${years[years.length - 1]}–${years[0]}` : ""]]
+    $("#pubstats").innerHTML = [["Publications", PUBS.length], ["Citations", cites.toLocaleString("en-US")], ["Journal articles", PUBS.filter((p) => p.type === "journal").length], ["Years of research", years.length ? `${years[years.length - 1]}–${years[0]}` : ""]]
       .map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
     $("#pubYear").innerHTML = `<option value="">All years</option>` + years.map((y) => `<option>${y}</option>`).join("");
     const types = [...new Set(PUBS.map((p) => p.type).filter(Boolean))];
@@ -310,7 +308,7 @@
       const ph = safeUrl(m.photo);
       return `<li class="person reveal"><div class="person__ph">${contourSvg(i)}${ph ? `<img src="${esc(ph)}" alt="Photo of ${esc(m.name)}" loading="lazy">` : esc(initials(m.name))}</div>
       <div class="person__b"><b>${safeUrl(m.link) ? `<a href="${esc(m.link)}" target="_blank" rel="noopener">${esc(m.name)}</a>` : esc(m.name)}</b><span class="role">${esc(m.role)}${m.since ? " · since " + esc(m.since) : ""}</span>${m.topic ? `<p>${esc(m.topic)}</p>` : ""}</div></li>`;
-    }).join("") || `<li class="emptybox">Member profiles coming soon.</li>`;
+    }).join("") || "";
     const al = d.alumni || [];
     if (!al.length) $("#alumniWrap").remove();
     else $("#alumni").innerHTML = al.map((m) => `<li><b>${safeUrl(m.link) ? `<a href="${esc(m.link)}" target="_blank" rel="noopener">${esc(m.name)}</a>` : esc(m.name)}</b><small>${esc(m.role)}${m.now ? " · now " + esc(m.now) : ""}</small></li>`).join("");
@@ -324,13 +322,14 @@
       const title = safeUrl(n.link) ? `<a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a>` : esc(n.title);
       return `<li class="reveal${i === 0 ? " feature" : ""}" id="${esc(n.id)}"><div class="ph">${contourSvg(i)}${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ""}</div>
         <div class="body"><time>${esc(n.date)}</time><h3>${title}</h3>${n.text ? `<p>${esc(n.text)}</p>` : ""}</div></li>`;
-    }).join("") || `<li class="emptybox">No news yet.</li>`;
+    }).join("") || "";
     const conf = d.conferences || [];
     if (!conf.length) $("#confWrap").remove();
     else $("#conflist").innerHTML = conf.map((c) => `<li><b>${esc(c.title)}</b>. ${esc(c.authors || "")} <em>${esc(c.event || "")}</em>${c.place ? ", " + esc(c.place) : ""}${c.year ? " (" + esc(c.year) + ")" : ""}.</li>`).join("");
     const gal = (d.gallery || []).filter((g) => safeUrl(g.image));
     $("#gallery").innerHTML = gal.length ? gal.map((g) => `<figure><img src="${esc(g.image)}" data-full="${esc(g.image)}" data-cap="${esc(g.caption || "")}" alt="${esc(g.caption || "Lab photo")}" loading="lazy" tabindex="0">${g.caption ? `<figcaption>${esc(g.caption)}</figcaption>` : ""}</figure>`).join("")
-      : `<div class="emptybox">Lab photos will appear here. Add them in the admin panel under Lab album.</div>`;
+      : "";
+    if (!gal.length) $("#albumSec")?.remove();
     lightbox($("#gallery"));
   };
 

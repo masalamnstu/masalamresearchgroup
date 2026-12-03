@@ -444,3 +444,5 @@ svg{stroke-linecap:round;stroke-linejoin:round}
   .chip{flex:none}
   .pubstats dd{font-size:1.7rem}
 }
+.prose .lead{font:400 1.6rem/1.45 var(--f-display);max-width:none}
+@media (max-width:640px){.prose .lead{font-size:1.3rem}}

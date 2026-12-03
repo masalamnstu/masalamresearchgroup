@@ -1,8 +1,8 @@
 {
   "meta": {
-    "siteTitle": "Prof. Dr. Mohammed Abdus Salam | Environmental Pollutants & Risk Assessment",
-    "description": "Professor of Environmental Science and Disaster Management at Noakhali Science and Technology University. Research on heavy metals, microplastics, air quality and environmental health risk in coastal Bangladesh.",
-    "lastUpdated": "2026-12-02",
+    "siteTitle": "MA Salam Research Group",
+    "description": "MA Salam Research Group at Noakhali Science and Technology University, led by Prof. Dr. Mohammed Abdus Salam. Research on heavy metals, microplastics, air quality and environmental health risk in coastal Bangladesh.",
+    "lastUpdated": "2026-12-03",
     "metricsNote": "Citation metrics from Google Scholar as of 2 December 2026."
   },
   "profile": {
@@ -13,13 +13,13 @@
     "department": "Department of Environmental Science and Disaster Management",
     "faculty": "Faculty of Science",
     "university": "Noakhali Science and Technology University (NSTU)",
-    "labName": "Dr. M. A. Salam Lab",
-    "labFullName": "Monitoring of Environmental Pollutants & Risk Assessment Lab",
+    "labName": "MA Salam Research Group",
+    "labFullName": "Environmental Pollutants & Risk Assessment",
     "tagline": "Tracing pollutants from source to plate, and measuring what they mean for people on the coast.",
-    "photo": "",
+    "photo": "portrait.jpg",
     "bio": [
-      "Mohammed Abdus Salam is a Professor in the Department of Environmental Science and Disaster Management at Noakhali Science and Technology University (NSTU), Bangladesh, where he leads the Monitoring of Environmental Pollutants & Risk Assessment Lab.",
-      "Trained in forestry at the Institute of Forestry and Environmental Sciences, University of Chittagong, he completed his MSc and PhD at Yokohama National University, Japan, as a Monbukagakusho (MEXT) scholar. He has since taught and researched in Japan, Malaysia and Bangladesh: as a Senior Lecturer at University Malaysia Kelantan, where he led a research group on environment and sustainability science, then at IUBAT and Independent University, Bangladesh, before joining NSTU in December 2016. He was promoted to Professor in December 2025.",
+      "Mohammed Abdus Salam is a Professor in the Department of Environmental Science and Disaster Management at Noakhali Science and Technology University (NSTU), Bangladesh, where he leads the MA Salam Research Group on environmental pollutants and risk assessment.",
+      "Trained in forestry at the Institute of Forestry and Environmental Sciences, University of Chittagong, he completed his MSc and PhD at Yokohama National University, Japan, as a Monbukagakusho (MEXT) scholar. He has since taught and researched in Japan, Malaysia and Bangladesh: as a Senior Lecturer at University Malaysia Kelantan, where he led a research group on environment and sustainability science, then at IUBAT and Independent University, Bangladesh, before joining NSTU in December 2016. He was promoted to Professor in December 2025 and served as Director of the university's Institute of Information Sciences in 2026.",
       "His group studies how heavy metals, microplastics and airborne particles move through soil, water, sediment, food and air, and what that exposure means for human health. Much of the current work is centred on the coastal and estuarine systems of southern Bangladesh."
     ],
     "interests": [
@@ -34,7 +34,7 @@
       "Groundwater",
       "Coastal and mangrove ecosystems"
     ],
-    "quote": "Looking for effective collaboration for research, publication and joint research grants."
+    "quote": "Looking for effective collaboration for research, publication and joint research grant hunting."
   },
   "metrics": [
     {
@@ -1736,7 +1736,7 @@
   "awards": [
     {
       "id": "a0",
-      "title": "NSTU Research Awards",
+      "title": "NSTU Research Awards (certificate of achievement)",
       "org": "Noakhali Science and Technology University",
       "year": "2021, 2023, 2024"
     },
@@ -1833,11 +1833,43 @@
   ],
   "news": [
     {
+      "id": "n12",
+      "date": "2026",
+      "title": "Industrial field visit to Paramount Agro, Gazipur",
+      "text": "Prof. Salam led fourth-year ESDM students on an industrial field visit to Paramount Agro in Gazipur.",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "n11",
+      "date": "Aug 2026",
+      "title": "Study visit to the Bangladesh Forest Research Institute",
+      "text": "On 17 August 2026, 34 third-year ESDM students and two teachers visited the Bangladesh Forest Research Institute (BFRI) in Chattogram. The day began with a briefing from BFRI scientists on the institute's research and innovations, followed by a tour of its facilities.",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "n10",
+      "date": "2026",
+      "title": "Sundarbans heavy-metal study published and covered in the national press",
+      "text": "The group's paper on heavy metals and ecological risk in mud soils from tourism-intensive areas of the Sundarbans was published in the International Journal of Environmental Science and Technology (Springer). The findings were reported by the national daily Kaler Kantho.",
+      "image": "",
+      "link": "https://scholar.google.com/scholar?q=%22Receptor+modeling+and+multivariate+analysis+of+heavy+metals+in+mud+soils%22"
+    },
+    {
       "id": "n7",
       "date": "Jun 2026",
-      "title": "Appointed Acting Director, Institute of Information Sciences",
-      "text": "Prof. Salam served as Acting Director of the Institute of Information Sciences (IIS) at NSTU from June to July 2026.",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Noakhali_Science_and_Technology_University_06.jpg?width=1600",
+      "title": "Took charge as Director, Institute of Information Sciences",
+      "text": "Prof. Salam formally took charge as Director of the Institute of Information Sciences (IIS) at NSTU, serving from June to July 2026.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Noakhali_Science_and_Technology_University.jpg?width=1600",
+      "link": ""
+    },
+    {
+      "id": "n9",
+      "date": "Jun 2026",
+      "title": "World Environment Day 2026 at ESDM",
+      "text": "The Department of Environmental Science and Disaster Management celebrated World Environment Day 2026, with the Vice-Chancellor as chief guest and the Pro-Vice-Chancellor and the Deputy Director of the Department of Environment, Noakhali, as special guests.",
+      "image": "",
       "link": ""
     },
     {
@@ -1851,15 +1883,15 @@
     {
       "id": "n8",
       "date": "2024",
-      "title": "NSTU Research Award 2024",
-      "text": "Recognised in the NSTU Research Awards, following earlier awards in 2021 and 2023.",
-      "image": "",
+      "title": "NSTU Research Awards",
+      "text": "Recognised in the NSTU Research Awards in 2021, 2023 and 2024, receiving a certificate of achievement for research performance.",
+      "image": "award-ceremony.jpg",
       "link": ""
     },
     {
       "id": "n1",
       "date": "2020",
-      "title": "Collaborative discussion between Dr. M. A. Salam Lab and delegates from the Netherlands",
+      "title": "Collaborative discussion between the research group and delegates from the Netherlands",
       "text": "Lab members met visiting Netherlands delegates to discuss future collaboration.",
       "image": "",
       "link": ""
@@ -1892,30 +1924,19 @@
       "id": "n5",
       "date": "2020",
       "title": "Farewell programme for undergraduate lab members",
-      "text": "Undergraduate members who completed their research projects were given a farewell by the lab.",
+      "text": "Undergraduate members who completed their research projects were given a farewell by the group.",
       "image": "",
       "link": ""
     }
   ],
   "conferences": [],
-  "gallery": [],
-  "service": {
-    "title": "Institution of Foresters Bangladesh (IFB)",
-    "intro": "Priorities he has set out for the Institution of Foresters Bangladesh:",
-    "items": [
-      "Launch a specialised forestry journal",
-      "Organise conferences, seminars and workshops with all forestry institutions to showcase forestry research",
-      "Hold quarterly round-table consultations with forestry experts, government and non-government organisations, donors and civil society, leading to working papers on better forest management",
-      "Support research and continuing education for forestry professionals",
-      "Build links with national and international forestry organisations to create more jobs",
-      "Build IFB into an active organisation through teamwork",
-      "Keep the forestry cadre for forestry graduates",
-      "Formalise IFB through registration and other official processes",
-      "Improve IFB branding and visibility",
-      "Create an emergency fund for social and community responsibility",
-      "Strengthen bonds among foresters"
-    ]
-  },
+  "gallery": [
+    {
+      "id": "g1",
+      "image": "award-ceremony.jpg",
+      "caption": "Receiving the NSTU Research Award certificate of achievement"
+    }
+  ],
   "contact": {
     "email": "masalam.esdm@nstu.edu.bd",
     "phone": "+880 1917 635348",
@@ -2097,19 +2118,35 @@
       "license": "Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Meghna_River_sediment_in_the_Bay_of_Bengal_%28MODIS_2019-11-24%29.jpg",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Meghna_River_sediment_in_the_Bay_of_Bengal_%28MODIS_2019-11-24%29.jpg?width=400"
+    },
+    {
+      "id": "cnstulake",
+      "title": "NSTU campus from the university lake",
+      "author": "আহসান হাবীব (Ahsan Habib)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Noakhali_Science_%26_Technology_University%28NSTU%29%2C_A_view_from_lake_of_NSTU%2C_Nov_2011.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Noakhali_Science_%26_Technology_University%28NSTU%29%2C_A_view_from_lake_of_NSTU%2C_Nov_2011.jpg?width=400"
+    },
+    {
+      "id": "cnstu1",
+      "title": "Noakhali Science and Technology University",
+      "author": "Rafid Sami",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Noakhali_Science_and_Technology_University.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Noakhali_Science_and_Technology_University.jpg?width=400"
     }
   ],
   "pages": {
     "homeImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sundarban_Mangrove_forest_07.jpg?width=1600",
     "homeCaption": "Mangrove creek in the Sundarbans",
-    "aboutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Administrative_Building_of_Noakhali_Science_and_Technology_University.jpg?width=1600",
-    "aboutCaption": "Administrative Building, Noakhali Science and Technology University",
+    "aboutImage": "award-ceremony.jpg",
+    "aboutCaption": "Receiving the NSTU Research Award certificate of achievement",
     "researchImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Meghna_River_sediment_in_the_Bay_of_Bengal_%28MODIS_2019-11-24%29.jpg?width=1600",
     "researchCaption": "Meghna sediment plume entering the Bay of Bengal, seen by MODIS",
     "publicationsImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Liquid_chromatograph_with_a_mass_spectrometer_operating_on_the_principle_of_flight_time_in_combination_with_a_quadrupole_analyzer_%28qTOF%29_in_CAFIA_laboratory%2C_Czech_Republic.jpg?width=1600",
     "publicationsCaption": "Analytical instruments in an environmental chemistry laboratory",
-    "labImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Noakhali_Science_and_Technology_University_06.jpg?width=1600",
-    "labCaption": "NSTU campus",
+    "labImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Noakhali_Science_%26_Technology_University%28NSTU%29%2C_A_view_from_lake_of_NSTU%2C_Nov_2011.jpg?width=1600",
+    "labCaption": "NSTU campus from the university lake",
     "newsImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Fishing_Boats_along_the_Coast.jpg?width=1600",
     "newsCaption": "Fishing boats along the Bangladesh coast",
     "contactImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Nijhum_Dwip_%2803%29.jpg?width=1600",

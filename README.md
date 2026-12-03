@@ -1,4 +1,4 @@
-# Prof. Dr. Mohammed Abdus Salam: academic website
+# MA Salam Research Group website
 
 A multi-page static website for GitHub Pages. All content lives in one file, `site.json`, and every page is built from it in the browser. The page at `/admin.html` lets you add, edit, reorder and delete content and publish it straight to GitHub, with no server and no cost.
 
@@ -6,7 +6,7 @@ All files sit together in the top level of the repository. Do not put them in su
 
 ```
 index.html          Home: banner, metrics, research cards, recent papers and news
-about.html          Biography, career timeline, education, awards, IFB service
+about.html          Biography, career timeline, education, awards
 research.html       Research themes, study-site map, field photos
 publications.html   All publications with search, filters, citation copy, BibTeX/CSV export
 lab.html            Supervision record, members, alumni, join-the-lab
@@ -18,6 +18,8 @@ site.json           All content
 style.css, site.js  Public site styles and script
 admin.css, admin.js Admin panel styles and script
 favicon.svg         Browser tab icon
+portrait.jpg        Portrait of Prof. Salam (Home and About)
+award-ceremony.jpg  Research Award ceremony photo (About banner, News, Photo album)
 .nojekyll           Tells GitHub Pages to serve files as they are
 assets/uploads/     Created automatically when you upload images from the admin panel
 ```
@@ -26,7 +28,7 @@ assets/uploads/     Created automatically when you upload images from the admin 
 
 Page banners and research photos are openly licensed images from Wikimedia Commons, loaded directly from Wikimedia. Each one is credited on `credits.html`, as the licences require. Replace any of them with your own photos in the admin panel under **Page banners** and **Research themes** (use **Upload image**). If you remove a Commons photo, also remove its entry under **Image credits**. The map uses OpenStreetMap/CARTO tiles and the Leaflet library.
 
-No photos of Prof. Salam or lab members are included. Upload them yourself (Profile → Portrait photo, Lab members → Photo, Lab album, News → Image) with their permission.
+The portrait and award ceremony photo are his own. Add more of his photos (field visits, events, lab work) under News → Image and Photo album. Lab member photos go under Lab members → Photo, with each person's permission.
 
 ## 1. Put the site on GitHub Pages
 

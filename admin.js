@@ -69,7 +69,7 @@
       { k: "image", l: "Image", t: "image" }, { k: "link", l: "Link (optional)" } ] },
     conferences: { label: "Conferences", kind: "list", title: "title", sub: (x) => `${x.event || ""} ${x.year || ""}`, newFirst: true, fields: [
       { k: "title", l: "Presentation title", req: true }, { k: "authors", l: "Authors" }, { k: "event", l: "Conference" }, { k: "place", l: "Place" }, { k: "year", l: "Year" } ] },
-    gallery: { label: "Lab album", kind: "list", title: "caption", sub: (x) => x.image, newFirst: true, fields: [
+    gallery: { label: "Photo album", kind: "list", title: "caption", sub: (x) => x.image, newFirst: true, fields: [
       { k: "image", l: "Photo", t: "image", req: true }, { k: "caption", l: "Caption" } ] },
     service: { label: "Service", kind: "object", fields: [
       { k: "title", l: "Heading" }, { k: "intro", l: "Intro line" }, { k: "items", l: "Items", t: "lines", help: "One per line." } ] },
@@ -81,7 +81,7 @@
       { k: "siteTitle", l: "Browser title" }, { k: "description", l: "Search description", t: "textarea", rows: 3 },
       { k: "metricsNote", l: "Note under metrics" }, { k: "lastUpdated", l: "Last updated", help: "Set automatically when you publish." } ] }
   };
-  const ORDER = ["profile", "pages", "metrics", "research", "studySites", "publications", "positions", "education", "awards", "supervision", "members", "alumni", "opportunities", "news", "conferences", "gallery", "service", "contact", "links", "credits", "meta"];
+  const ORDER = ["profile", "pages", "metrics", "research", "studySites", "publications", "positions", "education", "awards", "supervision", "members", "alumni", "opportunities", "news", "conferences", "gallery", "contact", "links", "credits", "meta"];
 
   /* ---------- state ---------- */
   let data = null, current = "profile", dirty = false, query = "";
