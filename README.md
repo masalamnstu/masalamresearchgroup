@@ -1,22 +1,25 @@
 # Prof. Dr. Mohammed Abdus Salam: academic website
 
-A multi-page static website for GitHub Pages. All content lives in one file, `data/site.json`, and every page is built from it in the browser. The page at `/admin.html` lets you add, edit, reorder and delete content and publish it straight to GitHub, with no server and no cost.
+A multi-page static website for GitHub Pages. All content lives in one file, `site.json`, and every page is built from it in the browser. The page at `/admin.html` lets you add, edit, reorder and delete content and publish it straight to GitHub, with no server and no cost.
+
+All files sit together in the top level of the repository. Do not put them in sub-folders.
 
 ```
 index.html          Home: banner, metrics, research cards, recent papers and news
 about.html          Biography, career timeline, education, awards, IFB service
-research.html       Five research themes with photos, methods and most-cited papers,
-                    an interactive map of study sites, and a field photo strip
-publications.html   All publications: search, topic/year/type filters, year chart,
-                    copy citation, BibTeX and CSV export, shareable filter links
+research.html       Research themes, study-site map, field photos
+publications.html   All publications with search, filters, citation copy, BibTeX/CSV export
 lab.html            Supervision record, members, alumni, join-the-lab
-news.html           News cards, conference presentations, lab album with lightbox
-contact.html        Office details, profile links, message form (opens the email app)
+news.html           News, conference presentations, lab album
+contact.html        Office details, profile links, message form
 credits.html        Licences for third-party photos
-admin.html          Content editor (not linked from the site, marked noindex)
-data/site.json      All content
-assets/             Styles, scripts, favicon, uploaded images
+admin.html          Content editor (not linked from the site)
+site.json           All content
+style.css, site.js  Public site styles and script
+admin.css, admin.js Admin panel styles and script
+favicon.svg         Browser tab icon
 .nojekyll           Tells GitHub Pages to serve files as they are
+assets/uploads/     Created automatically when you upload images from the admin panel
 ```
 
 ### Photos
@@ -52,11 +55,11 @@ The token stays in your browser only. Tick "Remember the token on this device" o
 - **Refresh citation counts** updates citations for every paper with a DOI from OpenAlex.
 - **Upload image** (profile photo, lab members, news, album) resizes the image to at most 1600 px and stores it in `assets/uploads/`.
 - **Preview** opens the site with your unpublished changes.
-- **Publish to GitHub** commits `data/site.json`. The live site refreshes in about a minute.
+- **Publish to GitHub** commits `site.json`. The live site refreshes in about a minute.
 - Unpublished changes are kept in this browser, so closing the tab does not lose them. **Reload from live site** discards them.
 - **Download JSON** saves a backup copy. **Import a JSON file** restores one.
 
-Without a token you can still edit, click **Download JSON**, and upload the file to `data/` on GitHub by hand.
+Without a token you can still edit, click **Download JSON**, and upload `site.json` to the repository by hand.
 
 ## 4. Things to check before going live
 

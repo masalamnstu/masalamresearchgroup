@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Site admin · M. A. Salam</title>
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/admin.css">
+<link rel="stylesheet" href="admin.css">
 </head>
 <body>
 <header class="bar">
@@ -54,7 +54,7 @@
   <form method="dialog" id="settingsForm">
     <header class="dlg__head"><h2 id="setTitle">GitHub settings</h2><button type="button" class="x" data-close aria-label="Close">×</button></header>
     <div class="dlg__body">
-      <p class="help">Changes are saved by committing <code>data/site.json</code> to your repository. GitHub Pages then rebuilds the site, usually within a minute.</p>
+      <p class="help">Changes are saved by committing <code>site.json</code> to your repository. GitHub Pages then rebuilds the site, usually within a minute.</p>
       <div class="grid2">
         <label class="f"><span>Owner (user or organisation)</span><input name="owner" required placeholder="e.g. your-username" autocomplete="off"></label>
         <label class="f"><span>Repository</span><input name="repo" required placeholder="e.g. your-username.github.io" autocomplete="off"></label>
@@ -73,6 +73,6 @@
 </dialog>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="assets/js/admin.js" defer></script>
+<script src="admin.js" defer></script>
 </body>
 </html>

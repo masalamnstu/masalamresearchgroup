@@ -1,4 +1,4 @@
-/* Admin panel: edit data/site.json in the browser and commit it to GitHub. */
+/* Admin panel: edit site.json in the browser and commit it to GitHub. */
 (() => {
   "use strict";
   const $ = (s, r = document) => r.querySelector(s);
@@ -133,7 +133,7 @@
     const btn = $("#btnSave"); btn.disabled = true; btn.textContent = "Publishing…";
     try {
       data.meta = data.meta || {}; data.meta.lastUpdated = today();
-      await putFile("data/site.json", b64(JSON.stringify(data, null, 2) + "\n"), `Update site content (${today()})`);
+      await putFile("site.json", b64(JSON.stringify(data, null, 2) + "\n"), `Update site content (${today()})`);
       setDirty(false); render();
       toast("Published. The live site updates in about a minute.", "good");
     } catch (e) { toast("Publish failed: " + e.message, "bad"); }
@@ -229,7 +229,7 @@
         const [sec, key] = f.from.split("."); const opts = [...new Set((data[sec] || []).map((x) => x[key]).filter(Boolean))];
         input = `<input id="${id}" name="${f.k}" list="${id}_l" value="${esc(v)}"><datalist id="${id}_l">${opts.map((x) => `<option value="${esc(x)}">`).join("")}</datalist>`;
       } else if (f.t === "image") {
-        input = `<div class="img"><img src="${esc(v || "assets/img/favicon.svg")}" alt="" data-prev>
+        input = `<div class="img"><img src="${esc(v || "favicon.svg")}" alt="" data-prev>
           <div class="col"><input id="${id}" name="${f.k}" value="${esc(v)}" placeholder="assets/uploads/photo.jpg or https://…"${req}>
           <label class="btn btn--sm btn--ghost" style="align-self:flex-start">Upload image<input type="file" accept="image/jpeg,image/png,image/webp" data-up="${f.k}" hidden></label></div></div>`;
       } else input = `<input id="${id}" name="${f.k}" type="${f.t === "number" ? "number" : f.t === "email" ? "email" : "text"}"${f.t === "number" ? ' step="any"' : ""} value="${esc(v)}" placeholder="${esc(f.ph || "")}"${req}>`;
@@ -348,18 +348,18 @@
   $("#settingsForm").addEventListener("submit", (e) => { e.preventDefault(); saveSettings(); $("#settings").close(); toast("Settings saved.", "good"); });
   $("#btnTest").addEventListener("click", async () => {
     saveSettings(); const m = $("#setMsg"); m.textContent = "Checking…";
-    try { const r = await gh(""); const f = await getFile("data/site.json");
-      m.textContent = `Connected to ${r.full_name}. ${r.permissions?.push ? "Write access confirmed." : "Warning: this token cannot write."} ${f ? "data/site.json found." : "data/site.json not found on this branch."}`;
+    try { const r = await gh(""); const f = await getFile("site.json");
+      m.textContent = `Connected to ${r.full_name}. ${r.permissions?.push ? "Write access confirmed." : "Warning: this token cannot write."} ${f ? "site.json found." : "site.json not found on this branch."}`;
     } catch (e) { m.textContent = "Connection failed: " + e.message; }
   });
 
   /* ---------- load ---------- */
   async function loadLive() {
     if (ghReady()) {
-      try { const f = await getFile("data/site.json"); if (f) return JSON.parse(unb64(f.content)); } catch (e) { console.warn(e); }
+      try { const f = await getFile("site.json"); if (f) return JSON.parse(unb64(f.content)); } catch (e) { console.warn(e); }
     }
-    const r = await fetch("data/site.json?v=" + Date.now(), { cache: "no-store" });
-    if (!r.ok) throw new Error("Could not load data/site.json");
+    const r = await fetch("site.json?v=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error("Could not load site.json");
     return r.json();
   }
   async function init(forceLive) {

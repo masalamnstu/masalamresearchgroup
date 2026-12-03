@@ -1,4 +1,4 @@
-/* Shared renderer for every public page. Content comes from data/site.json. */
+/* Shared renderer for every public page. Content comes from site.json. */
 (() => {
   "use strict";
   const $ = (s, r = document) => r.querySelector(s);
@@ -40,8 +40,8 @@
     if (new URLSearchParams(location.search).has("preview")) {
       try { const d = localStorage.getItem("salamSiteDraft"); if (d) { previewBar(); return JSON.parse(d); } } catch (e) {}
     }
-    const r = await fetch("data/site.json?v=" + Date.now(), { cache: "no-store" });
-    if (!r.ok) throw new Error("Could not load data/site.json");
+    const r = await fetch("site.json?v=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error("Could not load site.json");
     return r.json();
   }
   function previewBar() {
